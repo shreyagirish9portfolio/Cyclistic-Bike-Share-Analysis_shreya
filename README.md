@@ -39,6 +39,6 @@ Because exporting 5.6 million lines directly causes local hardware memory jams, 
 ## 5. Strategic Recommendations
 Based on the visual patterns identified above, I recommend the following three strategies to maximize casual-to-member conversions:
 
-1. **The "Weekend Warrior" Membership:** Launch a specialized, lower-tiered annual pass that grants unlimited access exclusively on Fridays, Saturdays, and Sundays to capture the massive recreational market segment.
-2. **Geotargeted Seasonal Marketing:** Deploy digital and physical advertising at bike stations situated near major city parks, waterfronts, and tourist destinations specifically during weekend peak hours in the summer.
-3. **In-App Milestones Promotions:** Implement a gamified notification system within the Cyclistic app. If a casual rider clocks more than three weekend trips in a single month, prompt them with a "Switch & Save" discount to convert to an annual membership instantly.
+1. **The "Weekend Warrior" Membership:** Launch a specialized, lower-tiered annual pass that grants unlimited access exclusively on Fridays and Saturdays to capture the massive recreational market segment.
+2. **Marketing:** Deploy digital and physical advertising at bike stations situated near major city parks, waterfronts, and tourist destinations specifically during weekend peak hours in the summer.
+3. **In-App Promotions:** Implement a gamified notification system within the Cyclistic app. If a casual rider clocks more than three weekend trips in a single month, prompt them with a discount to convert to an annual membership instantly.
